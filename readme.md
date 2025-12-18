@@ -8,11 +8,20 @@ The application is intended to help users manage properties, tenants, leases, pa
 
 Features (Planned / Typical)
 ----------------------------
-- **Property management**: Store and track property details (addresses, units, ownership).
-- **Tenant records**: Maintain tenant information and contact details.
-- **Leases and contracts**: Record lease terms, start/end dates, and status.
-- **Payments and invoices**: Track rent payments, invoices, and outstanding balances.
-- **Reporting**: Generate summaries useful for owners and managers.
+- **Renter-facing features**:
+  - Secure portal for renters to **view and pay bills** (e.g., rent, utilities, fees).
+  - Ability to **sign leases and documents electronically**.
+  - Submit and track **maintenance requests** with status updates.
+  - View **payment history**, upcoming charges, and lease details.
+  - Update **contact information** and communication preferences.
+
+- **Landlord / manager-facing features**:
+  - **Property management**: Store and track property details (addresses, units, ownership).
+  - **Tenant records**: Maintain tenant information and contact details.
+  - Create, manage, and track **lease agreements and documents**.
+  - **Payments and invoices**: Track rent payments, invoices, balances, and delinquencies.
+  - **Maintenance management**: View, assign, and track maintenance work orders.
+  - **Reporting and dashboards**: Generate summaries of income, occupancy, and operations.
 
 Project Structure
 -----------------
