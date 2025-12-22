@@ -10,6 +10,8 @@ lerna-debug.log*
 dist/
 build/
 *.tsbuildinfo
+frontend/dist/
+backend/dist/
 
 # Environment variables
 .env
@@ -72,3 +74,5 @@ temp/
 # yarn.lock
 # pnpm-lock.yaml
 
+# Vite
+frontend/.vite/
