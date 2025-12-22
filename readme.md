@@ -25,8 +25,52 @@ Features (Planned / Typical)
 
 Project Structure
 -----------------
-The codebase is organized under the `Property_Management` directory.  
-Additional subfolders will contain application code, configuration, tests, and documentation as the project evolves.
+```
+Property_Management/
+├── backend/                 # Node.js backend application
+│   ├── src/
+│   │   ├── config/         # Configuration files
+│   │   ├── controllers/    # Request handlers
+│   │   ├── middleware/     # Express middleware
+│   │   ├── models/         # Database models
+│   │   ├── routes/         # API routes
+│   │   ├── services/       # Business logic
+│   │   ├── types/          # TypeScript types
+│   │   ├── utils/          # Utility functions
+│   │   └── validators/     # Input validation
+│   ├── tests/              # Backend tests
+│   └── scripts/            # Backend scripts
+├── frontend/               # React frontend application
+│   ├── src/
+│   │   ├── assets/         # Images, styles, etc.
+│   │   ├── components/     # React components
+│   │   ├── context/        # React Context providers
+│   │   ├── hooks/          # Custom React hooks
+│   │   ├── pages/          # Page components
+│   │   ├── services/       # API service calls
+│   │   ├── types/          # TypeScript types
+│   │   └── utils/          # Utility functions
+│   ├── public/             # Static assets
+│   └── tests/              # Frontend tests
+├── database/               # Database-related files
+│   ├── migrations/         # Database migrations
+│   ├── seeds/              # Seed data
+│   ├── schemas/            # Database schemas
+│   └── scripts/            # Database scripts
+├── docs/                   # Documentation
+├── scripts/                # Project-wide scripts
+├── config/                 # Shared configuration
+├── tests/                  # Integration tests
+├── .github/
+│   └── workflows/          # GitHub Actions workflows
+└── ci/                     # CI/CD configuration files
+```
+
+Tech Stack
+----------
+- **Frontend**: React
+- **Backend**: Node.js
+- **Database**: PostgreSQL
 
 Getting Started
 ---------------
@@ -41,7 +85,6 @@ Contributing
 2. Make your changes and add tests if applicable.
 3. Open a pull request with a clear description of your changes.
 
-License
--------
-License information will be added here once selected for the project.
-
+Figma
+------------
+[Link](https://www.figma.com/board/TbeuoViqnIk6McAMeS3Y2U/Property_Management?node-id=0-1&p=f&t=IFKvbrbAh1ACtZ1K-0)
