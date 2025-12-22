@@ -41,7 +41,6 @@ Contributing
 2. Make your changes and add tests if applicable.
 3. Open a pull request with a clear description of your changes.
 
-License
--------
-License information will be added here once selected for the project.
-
+Figma
+------------
+[Link](https://www.figma.com/board/TbeuoViqnIk6McAMeS3Y2U/Property_Management?node-id=0-1&p=f&t=IFKvbrbAh1ACtZ1K-0)
