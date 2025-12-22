@@ -60,13 +60,17 @@ Property_Management/
 ├── docs/                   # Documentation
 ├── scripts/                # Project-wide scripts
 ├── config/                 # Shared configuration
-└── tests/                  # Integration tests
+├── tests/                  # Integration tests
+├── .github/
+│   └── workflows/          # GitHub Actions workflows
+└── ci/                     # CI/CD configuration files
 ```
 
 Tech Stack
 ----------
 - **Frontend**: React
 - **Backend**: Node.js
+- **Database**: PostgreSQL
 
 Getting Started
 ---------------

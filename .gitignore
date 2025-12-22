@@ -54,6 +54,9 @@ pids/
 *.sqlite
 *.sqlite3
 *.db
+# PostgreSQL
+*.pgsql
+*.pg_dump
 
 # OS files
 Thumbs.db
