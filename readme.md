@@ -88,3 +88,7 @@ Contributing
 Figma
 ------------
 [Link](https://www.figma.com/board/TbeuoViqnIk6McAMeS3Y2U/Property_Management?node-id=0-1&p=f&t=IFKvbrbAh1ACtZ1K-0)
+
+Database
+------------
+[Link](https://supabase.com/dashboard/org/urufxbxnaymhdvmxjvhd)
